@@ -1,0 +1,6 @@
+faster-whisper
+gradio
+gTTS
+langgraph
+langchain-openai
+python-dotenv
